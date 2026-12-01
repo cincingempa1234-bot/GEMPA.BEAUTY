@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Kami - Svastha Glow</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f9f7f4; color: #2c2c2c; }
+        header {
+            background: #fff; padding: 15px 40px; display: flex;
+            justify-content: space-between; align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100;
+        }
+        .logo { font-size: 20px; font-weight: bold; text-decoration: none; color: #2c2c2c; }
+        nav a { text-decoration: none; color: #555; margin-left: 20px; font-size: 14px; }
+        nav a.active { font-weight: bold; color: #000; }
+        
+        .container { max-width: 1150px; margin: 40px auto; padding: 0 20px; text-align: center; }
+        .filter-bar { margin: 25px 0 35px; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+        .btn-filter {
+            padding: 10px 20px; border: 1px solid #ccc; border-radius: 20px;
+            background: #fff; cursor: pointer; font-weight: bold; font-size: 12px;
+        }
+        .btn-filter.active, .btn-filter:hover { background: #2c2c2c; color: #fff; }
+
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px; text-align: left;
+        }
+        .card {
+            background: #fff; border-radius: 12px; overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.06); display: flex; flex-direction: column;
+        }
+        .card img { width: 100%; height: 180px; object-fit: cover; }
+        .card-body { padding: 15px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .brand { font-size: 11px; color: #8c7a6b; font-weight: bold; text-transform: uppercase; }
+        .title { font-size: 15px; font-weight: bold; margin: 5px 0; }
+        .desc { font-size: 12px; color: #666; margin-bottom: 12px; }
+        .bottom { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 10px; }
+        .price { font-weight: bold; font-size: 14px; }
+        .btn-buy { background: #f4c430; border: none; padding: 6px 12px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+
+        footer {
+            background: #2f2d2b; color: #ddd; padding: 40px; margin-top: 60px;
+            display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Svastha Glow</a>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="produk.html" class="active">Produk Kami</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html">Hubungi Kami</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Katalog Produk Kami</h1>
+    <p style="color:#666; margin-top:8px;">Klik kategori di bawah untuk menyaring produk skincare pilihan.</p>
+
+    <div class="filter-bar">
+        <button class="btn-filter active" onclick="saring('semua', this)">SEMUA</button>
+        <button class="btn-filter" onclick="saring('cleanser', this)">CLEANSER</button>
+        <button class="btn-filter" onclick="saring('toner', this)">TONER</button>
+        <button class="btn-filter" onclick="saring('serum', this)">SERUM</button>
+        <button class="btn-filter" onclick="saring('moisturizer', this)">MOISTURIZER</button>
+        <button class="btn-filter" onclick="saring('sunscreen', this)">SUNSCREEN</button>
+    </div>
+
+    <div class="grid" id="katalog">
+        <!-- CLEANSER -->
+        <div class="card" data-kat="cleanser"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Wardah • Cleanser</div><div class="title">Heartleaf Amino Gel Cleanser</div><div class="desc">Pembersih wajah lembut pH seimbang.</div></div><div class="bottom"><span class="price">Rp 34.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="cleanser"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Somethinc • Cleanser</div><div class="title">Low pH Gentle Jelly Cleanser</div><div class="desc">Tekstur jelly lembut tanpa bikin kering.</div></div><div class="bottom"><span class="price">Rp 99.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="cleanser"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Skintific • Cleanser</div><div class="title">5X Ceramide Low pH Cleanser</div><div class="desc">Menjaga kesehatan skin barrier.</div></div><div class="bottom"><span class="price">Rp 89.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="cleanser"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">NPURE • Cleanser</div><div class="title">Noni Probiotics Gel Cleanser</div><div class="desc">Ekstrak mengkudu alami untuk kulit sensitif.</div></div><div class="bottom"><span class="price">Rp 69.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="cleanser"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Emina • Cleanser</div><div class="title">Bright Stuff Face Wash</div><div class="desc">Mencerahkan kulit kusam remaja.</div></div><div class="bottom"><span class="price">Rp 22.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+
+        <!-- TONER -->
+        <div class="card" data-kat="toner"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Wardah • Toner</div><div class="title">Hydra Rose Petal Toner</div><div class="desc">Hidrasi maksimal hingga 72 jam.</div></div><div class="bottom"><span class="price">Rp 115.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="toner"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Avoskin • Toner</div><div class="title">Marine Collagen Toner</div><div class="desc">Menyamarkan bekas jerawat.</div></div><div class="bottom"><span class="price">Rp 139.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="toner"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">NPURE • Toner</div><div class="title">Centella Asiatica Face Toner</div><div class="desc">Meredakan jerawat meradang.</div></div><div class="bottom"><span class="price">Rp 95.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="toner"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Skintific • Toner</div><div class="title">5X Ceramide Soothing Toner</div><div class="desc">Mengembalikan kelembapan kulit.</div></div><div class="bottom"><span class="price">Rp 98.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="toner"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Azarine • Toner</div><div class="title">Moisture Rich Hydrating Toner</div><div class="desc">Bebas alkohol untuk mengunci lembap.</div></div><div class="bottom"><span class="price">Rp 59.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+
+        <!-- SERUM -->
+        <div class="card" data-kat="serum"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Wardah • Serum</div><div class="title">Lightening Serum Ampoule</div><div class="desc">10X Niacinamide cerahkan wajah.</div></div><div class="bottom"><span class="price">Rp 69.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="serum"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Somethinc • Serum</div><div class="title">Niacinamide + Sabi Beet</div><div class="desc">Memperbaiki tekstur kulit kusam.</div></div><div class="bottom"><span class="price">Rp 115.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
+        <div class="card" data-kat="serum"><img src="https://placehold.co"><div class="card-body"><div><div class="brand">Scarlett • Serum</div><div class="title">Brightly Ever After Serum</div><div class="desc">Kandungan Phyto Whitening & Vit C.</div></div><div class="bottom"><span class="price">Rp 65.000</span><button class="btn-buy" onclick="alert('Ditambahkan!')">🛒 +</button></div></div></div>
