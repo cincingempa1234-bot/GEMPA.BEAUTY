@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimoni Pelanggan — Svastha Glow</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: '#E8F3EE',
+            offwhite: '#FAF9F6',
+            blush: '#F4D0D0',
+            charcoal: '#2C3E35',
+            yellowcart: '#FFD700',
+            yellowcarthover: '#E6C200'
+          },
+          fontFamily: {
+            heading: ['Playfair Display', 'serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-offwhite text-charcoal font-body antialiased flex flex-col min-h-screen selection:bg-blush selection:text-charcoal">
+
+  <a href="https://wa.me/6281234567890?text=Halo%20Svastha%20Glow,%20saya%20ingin%20konsultasi%20produk%20skincare" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition duration-300 hover:scale-110 group" aria-label="Chat WhatsApp">
+    <i class="fab fa-whatsapp text-3xl"></i>
+    <span class="absolute right-16 bg-charcoal text-white text-xs px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition duration-200 pointer-events-none shadow-md">Chat Konsultasi CS</span>
+  </a>
+
+  <!-- Navbar -->
+  <nav class="sticky top-0 z-30 bg-offwhite/90 backdrop-blur-md border-b border-sage/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="index.html" class="flex items-center gap-2 group">
+          <div class="w-10 h-10 rounded-full bg-sage flex items-center justify-center text-charcoal font-heading font-bold text-xl border border-charcoal/10 group-hover:bg-blush transition">S</div>
+          <span class="font-heading text-2xl font-bold tracking-tight text-charcoal">Svastha <span class="text-emerald-700 italic font-normal">Glow</span></span>
+        </a>
+
+        <div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+          <a href="index.html" class="hover:text-emerald-700 transition">Beranda</a>
+          <a href="produk.html" class="hover:text-emerald-700 transition">Produk Kami</a>
+          <a href="artikel.html" class="hover:text-emerald-700 transition">Artikel</a>
+          <a href="tentang.html" class="hover:text-emerald-700 transition">Tentang Kami</a>
+          <a href="testimoni.html" class="text-emerald-700 font-semibold">Testimoni</a>
+          <a href="kontak.html" class="hover:text-emerald-700 transition">Hubungi Kami</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <button id="cartBtn" class="relative p-2.5 text-charcoal hover:bg-sage/50 rounded-full transition" aria-label="Keranjang Belanja">
+            <i class="fa-solid fa-bag-shopping text-xl"></i>
+            <span id="cartCount" class="absolute top-1 right-1 bg-amber-500 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow-sm">0</span>
+          </button>
+          <button id="mobileMenuBtn" class="md:hidden p-2 text-charcoal hover:bg-sage/50 rounded-lg transition" aria-label="Buka Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-offwhite border-b border-sage/60 px-4 pt-2 pb-6 space-y-3 font-medium text-sm">
+      <a href="index.html" class="block py-2 px-3 hover:bg-sage/40 rounded-lg transition">Beranda</a>
+      <a href="produk.html" class="block py-2 px-3 hover:bg-sage/40 rounded-lg transition">Produk Kami</a>
+      <a href="artikel.html" class="block py-2 px-3 hover:bg-sage/40 rounded-lg transition">Artikel</a>
+      <a href="tentang.html" class="block py-2 px-3 hover:bg-sage/40 rounded-lg transition">Tentang Kami</a>
+      <a href="testimoni.html" class="block py-2 px-3 bg-sage/50 rounded-lg font-semibold text-emerald-800">Testimoni</a>
+      <a href="kontak.html" class="block py-2 px-3 hover:bg-sage/40 rounded-lg transition">Hubungi Kami</a>
+    </div>
+  </nav>
+
+  <!-- Testimoni -->
+  <section class="py-16 bg-sage/20 flex-1">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold tracking-widest uppercase text-emerald-800">Ulasan Nyata</span>
+        <h1 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal mt-2 mb-4">Apa Kata Pelanggan Kami?</h1>
+        <p class="text-charcoal/70 text-sm sm:text-base">Pengalaman asli dari mereka yang telah menemukan skincare tepat bersama Svastha Glow.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl border border-sage shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 gap-1 text-sm mb-4">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-charcoal/80 text-sm italic leading-relaxed">
+              &ldquo;Belanja skincare di Svastha Glow bikin tenang banget karena produknya dijamin 100% original BPOM. Pengiriman cepat dan packing bubble wrap tebal!&rdquo;
+            </p>
+          </div>
+          <div class="flex items-center gap-4 mt-6 pt-6 border-t border-sage/50">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Nadia Putri" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h2 class="font-bold text-charcoal text-sm">Nadia Putri</h2>
+              <p class="text-xs text-charcoal/60">Kulit Sensitif &amp; Acne-Prone</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-sage shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 gap-1 text-sm mb-4">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-charcoal/80 text-sm italic leading-relaxed">
+              &ldquo;Artikel di web ini edukatif banget buat pemula kayak aku. Rekomendasi sunscreen-nya pas banget di kulit kombinasiku tanpa bikin lengket.&rdquo;
+            </p>
+          </div>
+          <div class="flex items-center gap-4 mt-6 pt-6 border-t border-sage/50">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=150" alt="Rina Salsabila" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h2 class="font-bold text-charcoal text-sm">Rina Salsabila</h2>
+              <p class="text-xs text-charcoal/60">Kulit Kombinasi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-sage shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="flex text-amber-400 gap-1 text-sm mb-4">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-charcoal/80 text-sm italic leading-relaxed">
+              &ldquo;Fitur Keranjang Kuningnya praktis banget! Pelayanan CS via WhatsApp juga sangat ramah saat konsultasi bahan aktif.&rdquo;
+            </p>
+          </div>
+          <div class="flex items-center gap-4 mt-6 pt-6 border-t border-sage/50">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Budi Pratama" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h2 class="font-bold text-charcoal text-sm">Budi Pratama</h2>
+              <p class="text-xs text-charcoal/60">Kulit Berminyak</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-white pt-14 pb-10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        <div class="space-y-3">
+          <a href="index.html" class="flex items-center gap-2">
+            <div class="w-9 h-9 rounded-full bg-sage text-charcoal font-heading font-bold text-lg flex items-center justify-center">S</div>
+            <span class="font-heading text-xl font-bold tracking-tight text-white">Svastha <span class="text-blush italic font-normal">Glow</span></span>
+          </a>
+          <p class="text-xs text-white/70 leading-relaxed">Kurasi skincare 100% original BPOM dan edukasi perawatan kulit terpercaya.</p>
+        </div>
+        <div>
+          <h4 class="font-heading text-base font-bold mb-3 text-blush">Jam Operasional</h4>
+          <ul class="space-y-1.5 text-xs text-white/80">
+            <li class="flex justify-between"><span>Senin - Jumat:</span> <span>08.00 - 20.00 WIB</span></li>
+            <li class="flex justify-between"><span>Sabtu:</span> <span>09.00 - 17.00 WIB</span></li>
+            <li class="flex justify-between"><span>Minggu / Libur:</span> <span>Tutup</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading text-base font-bold mb-3 text-blush">Ikuti Kami</h4>
+          <div class="flex space-x-3">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/10 hover:bg-blush hover:text-charcoal flex items-center justify-center transition text-sm" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/10 hover:bg-blush hover:text-charcoal flex items-center justify-center transition text-sm" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-6 text-center text-xs text-white/50">
+        <p>&copy; 2026 Svastha Glow. Hak Cipta Dilindungi Undang-Undang.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cartModal" class="fixed inset-0 z-50 overflow-hidden hidden" role="dialog" aria-modal="true">
+    <div class="absolute inset-0 bg-charcoal/50 transition-opacity opacity-0" id="cartBackdrop"></div>
+    <div class="pointer-events-none fixed inset-y-0 right-0 flex max-w-full pl-10">
+      <div class="pointer-events-auto w-screen max-w-md transform transition ease-in-out duration-300 translate-x-full" id="cartPanel">
+        <div class="flex h-full flex-col bg-white shadow-2xl">
+          <div class="flex-1 overflow-y-auto px-6 py-6">
+            <div class="flex items-center justify-between pb-4 border-b border-sage">
+              <h2 class="font-heading text-lg font-bold text-charcoal flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping text-emerald-800"></i> Keranjang Belanja
+              </h2>
+              <button id="closeCartBtn" class="p-2 text-charcoal/60 hover:text-charcoal rounded-lg" aria-label="Tutup Keranjang">
+                <i class="fa-solid fa-xmark text-xl"></i>
+              </button>
+            </div>
+            <div class="mt-6" id="cartItemsContainer"></div>
+          </div>
+          <div class="border-t border-sage px-6 py-6 bg-offwhite">
+            <div class="flex justify-between text-base font-bold text-charcoal mb-4">
+              <p>Total Pembayaran</p>
+              <p id="cartTotalPrice" class="text-emerald-800">Rp 0</p>
+            </div>
+            <button id="checkoutBtn" class="w-full bg-amber-400 hover:bg-amber-500 text-charcoal font-bold py-3.5 px-4 rounded-xl shadow-md transition">
+              Lanjut ke Checkout
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
